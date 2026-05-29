@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nanny Service – Dana Al Tawash | UAE</title>
+  <meta name="description" content="Book certified, caring nannies in UAE. Background-checked, trained, and trusted by thousands of families. Book online in minutes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ── Service Page Specific Styles ── */
+    .service-hero {
+      background: var(--navy);
+      padding: 0;
+      overflow: hidden;
+      position: relative;
+    }
+    .service-hero__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(11,31,58,.92) 45%, rgba(11,31,58,.3) 100%);
+      z-index: 1;
+    }
+    .service-hero__bg {
+      position: absolute;
+      inset: 0;
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+    }
+    .service-hero__content {
+      position: relative;
+      z-index: 2;
+      padding: 80px 0 72px;
+    }
+    .service-hero__breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255,255,255,.5);
+      margin-bottom: 20px;
+    }
+    .service-hero__breadcrumb a { color: rgba(255,255,255,.5); transition: color .2s; }
+    .service-hero__breadcrumb a:hover { color: var(--gold); }
+    .service-hero__breadcrumb i { font-size: 10px; }
+    .service-hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background: rgba(201,151,63,.15);
+      border: 1px solid rgba(201,151,63,.3);
+      color: var(--gold);
+      border-radius: var(--radius-full);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      margin-bottom: 16px;
+    }
+    .service-hero__title {
+      font-size: clamp(36px, 5vw, 62px);
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 16px;
+      letter-spacing: -1px;
+    }
+    .service-hero__title span { color: var(--gold); }
+    .service-hero__desc {
+      font-size: 17px;
+      color: rgba(255,255,255,.7);
+      max-width: 540px;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .service-hero__stats {
+      display: flex;
+      gap: 28px;
+      margin-bottom: 32px;
+    }
+    .sh-stat strong {
+      display: block;
+      font-family: 'Poppins', sans-serif;
+      font-size: 24px;
+      font-weight: 900;
+      color: var(--white);
+    }
+    .sh-stat span { font-size: 12px; color: rgba(255,255,255,.5); }
+    .service-hero__ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    /* Sticky CTA Bar */
+    .sticky-cta {
+      position: sticky;
+      top: var(--header-h);
+      z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-sm);
+    }
+    .sticky-cta__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+    .sticky-cta__service {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sticky-cta__icon {
+      width: 38px;
+      height: 38px;
+      background: var(--navy);
+      color: var(--gold);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+    .sticky-cta__name { font-weight: 700; color: var(--navy); font-size: 15px; }
+    .sticky-cta__price { font-size: 13px; color: var(--gray-400); }
+    .sticky-cta__actions { display: flex; gap: 10px; }
+
+    /* Service Features */
+    .service-features__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .sf-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      text-align: center;
+      transition: all var(--transition);
+    }
+    .sf-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .sf-card__icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      margin: 0 auto 14px;
+    }
+    .sf-card h4 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+    .sf-card p { font-size: 13.5px; color: var(--gray-500); }
+
+    /* Gallery */
+    .service-gallery { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; border-radius: var(--radius-xl); overflow: hidden; height: 420px; }
+    .service-gallery__main { grid-row: 1 / 3; }
+    .service-gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* FAQ */
+    .faq__list { display: flex; flex-direction: column; gap: 10px; max-width: 760px; margin: 0 auto; }
+    .faq-item {
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: box-shadow var(--transition);
+    }
+    .faq-item:hover { box-shadow: var(--shadow-sm); }
+    .faq-item__q {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--navy);
+      cursor: pointer;
+      background: var(--white);
+      transition: background var(--transition);
+      user-select: none;
+    }
+    .faq-item__q:hover { background: var(--gray-50); }
+    .faq-item__q i { transition: transform .3s; color: var(--gray-300); font-size: 13px; flex-shrink: 0; }
+    .faq-item.open .faq-item__q i { transform: rotate(180deg); color: var(--navy); }
+    .faq-item__a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s ease;
+      font-size: 14.5px;
+      color: var(--gray-500);
+      line-height: 1.7;
+      padding: 0 20px;
+    }
+    .faq-item.open .faq-item__a { max-height: 200px; padding: 0 20px 18px; }
+
+    /* Profile Cards */
+    .staff-profiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .staff-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: all var(--transition);
+    }
+    .staff-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .staff-card__photo { width: 100%; height: 200px; object-fit: cover; object-position: top; }
+    .staff-card__info { padding: 16px; }
+    .staff-card__name { font-size: 16px; font-weight: 700; color: var(--navy); }
+    .staff-card__role { font-size: 12px; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 8px; }
+    .staff-card__tags { display: flex; flex-wrap: wrap; gap: 4px; }
+    .staff-tag { font-size: 11px; background: var(--gray-100); color: var(--gray-600); padding: 3px 8px; border-radius: var(--radius-full); font-weight: 500; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .service-features__grid { grid-template-columns: repeat(2, 1fr); }
+      .staff-profiles { grid-template-columns: repeat(2, 1fr); }
+      .service-gallery { height: 280px; }
+    }
+    @media (max-width: 640px) {
+      .service-hero__stats { gap: 20px; }
+      .service-hero__ctas { flex-direction: column; }
+      .service-features__grid { grid-template-columns: 1fr; }
+      .staff-profiles { grid-template-columns: 1fr; }
+      .service-gallery { grid-template-columns: 1fr; grid-template-rows: 200px 100px 100px; height: auto; }
+      .service-gallery__main { grid-row: auto; }
+      .sticky-cta__service { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ HEADER ══ -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="nav__logo">
+          <div class="nav__logo-icon"><i class="fas fa-home"></i></div>
+          <div class="nav__logo-text">
+            <span class="nav__logo-main">Dana Al Tawash</span>
+            <span class="nav__logo-sub">Home Services</span>
+          </div>
+        </a>
+        <ul class="nav__menu">
+          <li><a href="index.html#services" class="nav__link">Services</a></li>
+          <li><a href="index.html#packages" class="nav__link">Packages</a></li>
+          <li><a href="index.html#how-it-works" class="nav__link">How It Works</a></li>
+          <li><a href="index.html#testimonials" class="nav__link">Reviews</a></li>
+          <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <a href="https://wa.me/971500000000" class="nav__whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i><span>WhatsApp</span>
+          </a>
+          <button class="nav__icon-btn nav__cart-btn" id="cartBtn" title="Cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="nav__cart-badge" id="cartBadge">0</span>
+          </button>
+          <button class="btn btn--primary btn--sm" onclick="openBookingModal('Nanny')">Book Now</button>
+        </div>
+        <button class="nav__hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu__inner">
+        <ul>
+          <li><a href="index.html#services" class="mobile-menu__link"><i class="fas fa-concierge-bell"></i> Services</a></li>
+          <li><a href="index.html#packages" class="mobile-menu__link"><i class="fas fa-tags"></i> Packages</a></li>
+          <li><a href="index.html#contact" class="mobile-menu__link"><i class="fas fa-phone"></i> Contact</a></li>
+        </ul>
+        <div class="mobile-menu__ctas">
+          <a href="https://wa.me/971500000000" class="btn btn--whatsapp btn--full" target="_blank"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+          <button class="btn btn--primary btn--full" onclick="openBookingModal('Nanny')"><i class="fas fa-calendar-check"></i> Book Nanny</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ SERVICE HERO ══ -->
+  <section class="service-hero">
+    <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=1400&h=600&fit=crop" alt="Nanny Service" class="service-hero__bg">
+    <div class="service-hero__overlay"></div>
+    <div class="container">
+      <div class="service-hero__content">
+        <div class="service-hero__breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <a href="index.html#services">Services</a>
+          <i class="fas fa-chevron-right"></i>
+          <span style="color:rgba(255,255,255,.75)">Nanny Service</span>
+        </div>
+        <div class="service-hero__badge"><i class="fas fa-star"></i> Top Rated Service</div>
+        <h1 class="service-hero__title">Professional <span>Nanny</span> Service</h1>
+        <p class="service-hero__desc">Caring, background-checked nannies who give your children the love, stimulation, and safety they deserve — so you can work, rest, and thrive.</p>
+        <div class="service-hero__stats">
+          <div class="sh-stat"><strong>980+</strong><span>Nannies Placed</span></div>
+          <div class="sh-stat"><strong>4.9★</strong><span>Average Rating</span></div>
+          <div class="sh-stat"><strong>48h</strong><span>Avg. Placement</span></div>
+          <div class="sh-stat"><strong>AED 3,200</strong><span>Starting/month</span></div>
+        </div>
+        <div class="service-hero__ctas">
+          <button class="btn btn--primary btn--lg" onclick="openBookingModal('Nanny')">
+            <i class="fas fa-calendar-check"></i> Book a Nanny Now
+          </button>
+          <a href="https://wa.me/971500000000" class="btn btn--whatsapp btn--lg" target="_blank">
+            <i class="fab fa-whatsapp"></i> Ask a Question
+          </a>
+          <button class="btn btn--outline btn--lg" style="border-color:rgba(255,255,255,.4);color:var(--white)" onclick="addToCart('Nanny', 3200)">
+            <i class="fas fa-cart-plus"></i> Add to Cart
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ STICKY CTA BAR ══ -->
+  <div class="sticky-cta">
+    <div class="container">
+      <div class="sticky-cta__inner">
+        <div class="sticky-cta__service">
+          <div class="sticky-cta__icon"><i class="fas fa-baby"></i></div>
+          <div>
+            <div class="sticky-cta__name">Nanny Service</div>
+            <div class="sticky-cta__price">From AED 3,200/month</div>
+          </div>
+        </div>
+        <div class="sticky-cta__actions">
+          <button class="btn btn--ghost btn--sm" onclick="addToCart('Nanny', 3200)">
+            <i class="fas fa-cart-plus"></i> Add to Cart
+          </button>
+          <button class="btn btn--primary btn--sm" onclick="openBookingModal('Nanny')">
+            <i class="fas fa-calendar-check"></i> Book Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ FEATURES ══ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">What's Included</div>
+        <h2 class="section-title">What Makes Our Nannies Special</h2>
+        <p class="section-subtitle">Every nanny placed through Dana Al Tawash meets our strict 12-point vetting standard.</p>
+      </div>
+      <div class="service-features__grid" data-animate="fade-up">
+        <div class="sf-card">
+          <div class="sf-card__icon" style="background:#EFF6FF;color:#2563EB"><i class="fas fa-user-check"></i></div>
+          <h4>Full Background Check</h4>
+          <p>Criminal records, employment history, and reference verification done before every placement.</p>
+        </div>
+        <div class="sf-card">
+          <div class="sf-card__icon" style="background:#FEF9EE;color:var(--gold)"><i class="fas fa-graduation-cap"></i></div>
+          <h4>Childcare Training</h4>
+          <p>80+ hours of training in child development, first aid, nutrition, and child psychology.</p>
+        </div>
+        <div class="sf-card">
+          <div class="sf-card__icon" style="background:var(--green-bg);color:var(--green)"><i class="fas fa-heartbeat"></i></div>
+          <h4>First Aid Certified</h4>
+          <p>All nannies hold current CPR and pediatric first aid certification from accredited bodies.</p>
+        </div>
+        <div class="sf-card">
+          <div class="sf-card__icon" style="background:#F5F3FF;color:var(--purple)"><i class="fas fa-language"></i></div>
+          <h4>Multilingual</h4>
+          <p>Nannies available in Arabic, English, Tagalog, Hindi, French, and more.</p>
+        </div>
+        <div class="sf-card">
+          <div class="sf-card__icon" style="background:#FFF1F2;color:var(--rose)"><i class="fas fa-home"></i></div>
+          <h4>Live-in or Live-out</h4>
+          <p>Flexible arrangements to match your family's lifestyle — full-time, part-time, or weekend.</p>
+        </div>
+        <div class="sf-card">
+          <div class="sf-card__icon" style="background:#F0FDFA;color:var(--teal)"><i class="fas fa-sync-alt"></i></div>
+          <h4>Free Replacement</h4>
+          <p>Not a perfect match? We'll replace your nanny free of charge, guaranteed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ GALLERY ══ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Gallery</div>
+        <h2 class="section-title">Our Nannies at Work</h2>
+        <p class="section-subtitle">Real families, real moments — the warmth we bring to every home.</p>
+      </div>
+      <div class="service-gallery" data-animate="fade-up">
+        <div class="service-gallery__main">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&h=500&fit=crop" alt="Nanny with child">
+        </div>
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?w=300&h=240&fit=crop" alt="Childcare">
+        <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=300&h=240&fit=crop" alt="Happy children">
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PACKAGES ══ -->
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Pricing</div>
+        <h2 class="section-title">Nanny Service Packages</h2>
+        <p class="section-subtitle">Choose the plan that fits your family's needs.</p>
+      </div>
+      <div class="packages__grid" style="max-width:960px;margin:0 auto" data-animate="fade-up">
+        <!-- Basic -->
+        <div class="package-card">
+          <div class="package-card__header">
+            <div class="package-card__icon"><i class="fas fa-leaf"></i></div>
+            <h3 class="package-card__name">Basic Nanny</h3>
+            <p class="package-card__tagline">Part-time care, 5 days/week</p>
+          </div>
+          <div class="package-card__price">
+            <span class="package-card__currency">AED</span>
+            <span class="package-card__amount">3,200</span>
+            <span class="package-card__period">/month</span>
+          </div>
+          <ul class="package-card__features">
+            <li class="included"><i class="fas fa-check"></i> 8 hours/day, 5 days/week</li>
+            <li class="included"><i class="fas fa-check"></i> Standard background check</li>
+            <li class="included"><i class="fas fa-check"></i> Basic childcare training</li>
+            <li class="included"><i class="fas fa-check"></i> 1 free replacement</li>
+            <li class="excluded"><i class="fas fa-times"></i> Live-in option</li>
+            <li class="excluded"><i class="fas fa-times"></i> Educational activities</li>
+          </ul>
+          <button class="btn btn--outline btn--full" onclick="selectPackage('Basic Nanny', 3200)">Get Started</button>
+        </div>
+        <!-- Standard -->
+        <div class="package-card package-card--featured">
+          <div class="package-card__popular">Most Popular</div>
+          <div class="package-card__header">
+            <div class="package-card__icon"><i class="fas fa-crown"></i></div>
+            <h3 class="package-card__name">Standard Nanny</h3>
+            <p class="package-card__tagline">Full-time care, 6 days/week</p>
+          </div>
+          <div class="package-card__price">
+            <span class="package-card__currency">AED</span>
+            <span class="package-card__amount">4,500</span>
+            <span class="package-card__period">/month</span>
+          </div>
+          <ul class="package-card__features">
+            <li class="included"><i class="fas fa-check"></i> 10 hours/day, 6 days/week</li>
+            <li class="included"><i class="fas fa-check"></i> Enhanced background check</li>
+            <li class="included"><i class="fas fa-check"></i> Full childcare + education</li>
+            <li class="included"><i class="fas fa-check"></i> 3 free replacements</li>
+            <li class="included"><i class="fas fa-check"></i> Live-in option available</li>
+            <li class="excluded"><i class="fas fa-times"></i> Overnight care</li>
+          </ul>
+          <button class="btn btn--primary btn--full" onclick="selectPackage('Standard Nanny', 4500)">
+            <i class="fas fa-calendar-check"></i> Book This Plan
+          </button>
+        </div>
+        <!-- Premium -->
+        <div class="package-card">
+          <div class="package-card__header">
+            <div class="package-card__icon"><i class="fas fa-gem"></i></div>
+            <h3 class="package-card__name">Premium Nanny</h3>
+            <p class="package-card__tagline">Live-in, 7 days/week</p>
+          </div>
+          <div class="package-card__price">
+            <span class="package-card__currency">AED</span>
+            <span class="package-card__amount">6,500</span>
+            <span class="package-card__period">/month</span>
+          </div>
+          <ul class="package-card__features">
+            <li class="included"><i class="fas fa-check"></i> Full-time live-in, 7 days</li>
+            <li class="included"><i class="fas fa-check"></i> Elite background check</li>
+            <li class="included"><i class="fas fa-check"></i> Education + overnight care</li>
+            <li class="included"><i class="fas fa-check"></i> Unlimited replacements</li>
+            <li class="included"><i class="fas fa-check"></i> Newborn specialist option</li>
+            <li class="included"><i class="fas fa-check"></i> VIP concierge support</li>
+          </ul>
+          <button class="btn btn--gold btn--full" onclick="selectPackage('Premium Nanny', 6500)">
+            <i class="fas fa-gem"></i> Go Premium
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ STAFF PROFILES ══ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Meet Our Team</div>
+        <h2 class="section-title">Sample Nanny Profiles</h2>
+        <p class="section-subtitle">Browse a selection of our available nannies. Profiles are updated weekly.</p>
+      </div>
+      <div class="staff-profiles" data-animate="fade-up">
+        <div class="staff-card">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=300&h=250&fit=crop&crop=faces" alt="Maria S." class="staff-card__photo">
+          <div class="staff-card__info">
+            <div class="staff-card__role">Senior Nanny · 7 Years Exp.</div>
+            <div class="staff-card__name">Maria S.</div>
+            <div style="color:var(--gold);font-size:13px;margin:6px 0"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.9</div>
+            <div class="staff-card__tags">
+              <span class="staff-tag">Newborns</span>
+              <span class="staff-tag">English/Tagalog</span>
+              <span class="staff-tag">First Aid</span>
+              <span class="staff-tag">Available Now</span>
+            </div>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=250&fit=crop&crop=faces" alt="Priya K." class="staff-card__photo">
+          <div class="staff-card__info">
+            <div class="staff-card__role">Specialist Nanny · 5 Years Exp.</div>
+            <div class="staff-card__name">Priya K.</div>
+            <div style="color:var(--gold);font-size:13px;margin:6px 0"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.8</div>
+            <div class="staff-card__tags">
+              <span class="staff-tag">Toddlers</span>
+              <span class="staff-tag">English/Hindi</span>
+              <span class="staff-tag">Education Focus</span>
+              <span class="staff-tag">Available Now</span>
+            </div>
+          </div>
+        </div>
+        <div class="staff-card">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=300&h=250&fit=crop&crop=faces" alt="Aisha M." class="staff-card__photo">
+          <div class="staff-card__info">
+            <div class="staff-card__role">Bilingual Nanny · 4 Years Exp.</div>
+            <div class="staff-card__name">Aisha M.</div>
+            <div style="color:var(--gold);font-size:13px;margin:6px 0"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> 4.7</div>
+            <div class="staff-card__tags">
+              <span class="staff-tag">School-Age</span>
+              <span class="staff-tag">Arabic/English</span>
+              <span class="staff-tag">Montessori</span>
+              <span class="staff-tag">Available Now</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="services__cta" style="margin-top:32px" data-animate="fade-up">
+        <button class="btn btn--primary btn--lg" onclick="openBookingModal('Nanny')">
+          <i class="fas fa-calendar-check"></i> Book a Nanny Now
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ REVIEWS ══ -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Reviews</div>
+        <h2 class="section-title">What Parents Say</h2>
+      </div>
+      <div class="testimonials__wrapper" data-animate="fade-up">
+        <div class="testimonials__slider" id="testimonialSlider">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-card__text">"Our nanny Maria has been with us for 3 years. She is exceptional — my twins absolutely love her. Dana Al Tawash made the entire process seamless from day one."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&crop=faces" alt="Mariam" class="testimonial-card__photo">
+              <div><strong>Mariam Al Rashidi</strong><span>Dubai, UAE</span></div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-card__text">"As a working mother, finding a trustworthy nanny was my biggest challenge. Dana Al Tawash's screening process gave me absolute confidence. Priya is wonderful with our daughter."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=faces" alt="Fatima" class="testimonial-card__photo">
+              <div><strong>Fatima Al Khalili</strong><span>Abu Dhabi, UAE</span></div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p class="testimonial-card__text">"We asked for a bilingual Arabic/English nanny, and they found us Aisha who exceeded all expectations. The booking process was fast and the contract was completely transparent."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=60&h=60&fit=crop&crop=faces" alt="Noura" class="testimonial-card__photo">
+              <div><strong>Noura Al Hassan</strong><span>Sharjah, UAE</span></div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials__controls">
+          <button class="testimonials__arrow" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonials__dots" id="testimonialDots"></div>
+          <button class="testimonials__arrow" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FAQ ══ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">FAQ</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq__list" data-animate="fade-up">
+        <div class="faq-item open">
+          <div class="faq-item__q" onclick="toggleFaq(this)">
+            How long does it take to find a nanny?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-item__a">Most placements are completed within 24–72 hours. We maintain a large network of pre-vetted nannies so we can match you quickly based on your specific requirements.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-item__q" onclick="toggleFaq(this)">
+            What if I'm not happy with the nanny?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-item__a">We offer free replacement guarantees on all plans. Standard plan includes 3 replacements, Premium plan includes unlimited replacements — no questions asked.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-item__q" onclick="toggleFaq(this)">
+            Are the nannies insured and legally employed?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-item__a">Yes. All placements include full UAE labor law compliance, mandatory health insurance, and an official employment contract. We handle all legal paperwork on your behalf.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-item__q" onclick="toggleFaq(this)">
+            Can I request a nanny who speaks a specific language?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-item__a">Absolutely. We have nannies fluent in Arabic, English, Tagalog, Hindi, Urdu, French, and several other languages. Specify your language preference when booking.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-item__q" onclick="toggleFaq(this)">
+            What's included in the background check?
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <div class="faq-item__a">Our verification includes criminal record checks, previous employer references, document authentication, health screening (including TB and hepatitis), and a personal interview with our team.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER CTA ══ -->
+  <section style="background:var(--navy);padding:56px 0;text-align:center">
+    <div class="container">
+      <h2 style="color:var(--white);font-size:clamp(24px,3vw,36px);margin-bottom:12px">Ready to Book Your Nanny?</h2>
+      <p style="color:rgba(255,255,255,.6);margin-bottom:28px;font-size:17px">Join 980+ UAE families who trust Dana Al Tawash for professional childcare.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn--gold btn--lg" onclick="openBookingModal('Nanny')">
+          <i class="fas fa-calendar-check"></i> Book a Nanny Now
+        </button>
+        <a href="https://wa.me/971500000000" class="btn btn--whatsapp btn--lg" target="_blank">
+          <i class="fab fa-whatsapp"></i> Talk to Us Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="index.html" class="footer__logo">
+              <div class="footer__logo-icon"><i class="fas fa-home"></i></div>
+              <div><span class="footer__logo-main">Dana Al Tawash</span><span class="footer__logo-sub">Home Services</span></div>
+            </a>
+            <p class="footer__brand-desc">UAE's premier home services platform. Licensed, regulated, and dedicated to excellence since 2018.</p>
+            <div class="footer__social">
+              <a href="#" class="footer__social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="footer__social-link"><i class="fab fa-tiktok"></i></a>
+              <a href="#" class="footer__social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://wa.me/971500000000" class="footer__social-link footer__social-link--whatsapp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="footer__col">
+            <h5 class="footer__col-title">Our Services</h5>
+            <ul class="footer__links">
+              <li><a href="nanny.html">Nannies</a></li>
+              <li><a href="nanny.html">Housemaids</a></li>
+              <li><a href="nanny.html">Home Nursing</a></li>
+              <li><a href="nanny.html">Drivers</a></li>
+              <li><a href="nanny.html">Private Chefs</a></li>
+              <li><a href="nanny.html">Elderly Care</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h5 class="footer__col-title">Contact</h5>
+            <ul class="footer__contact">
+              <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/971500000000">+971 50 000 0000</a></li>
+              <li><i class="fas fa-phone"></i><a href="tel:+97140000000">+971 4 000 0000</a></li>
+              <li><i class="fas fa-envelope"></i><a href="mailto:info@danatawash.ae">info@danatawash.ae</a></li>
+              <li><i class="fas fa-clock"></i>Sat–Thu: 8AM–9PM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2026 Dana Al Tawash. All Rights Reserved.</p>
+          <div class="footer__license"><i class="fas fa-shield-alt"></i> Licensed by UAE MOHRE</div>
+          <div class="footer__payments"><i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-apple-pay"></i></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/971500000000" class="whatsapp-float" target="_blank">
+    <div class="whatsapp-float__pulse"></div>
+    <i class="fab fa-whatsapp whatsapp-float__icon"></i>
+    <span class="whatsapp-float__label">Talk To Us Instantly</span>
+  </a>
+
+  <!-- Mobile Sticky -->
+  <div class="mobile-sticky">
+    <a href="https://wa.me/971500000000" class="btn btn--whatsapp mobile-sticky__btn" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    <button class="btn btn--primary mobile-sticky__btn" onclick="openBookingModal('Nanny')"><i class="fas fa-calendar-check"></i> Book Nanny</button>
+  </div>
+
+  <!-- Booking Modal (same as homepage) -->
+  <div class="modal-overlay" id="bookingOverlay" onclick="closeBookingModal()"></div>
+  <div class="booking-modal" id="bookingModal">
+    <div class="booking-modal__header">
+      <div class="booking-modal__logo"><i class="fas fa-calendar-check"></i> Book Nanny Service</div>
+      <button class="booking-modal__close" onclick="closeBookingModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="booking-modal__body">
+      <div class="booking-modal__steps">
+        <div class="bm-step active" id="bmStep1"><span class="bm-step__num">1</span> Package</div>
+        <div class="bm-step__line"></div>
+        <div class="bm-step" id="bmStep2"><span class="bm-step__num">2</span> Details</div>
+        <div class="bm-step__line"></div>
+        <div class="bm-step" id="bmStep3"><span class="bm-step__num">3</span> Confirm</div>
+      </div>
+      <div class="bm-panel active" id="bmPanel1">
+        <h3>Which package suits you?</h3>
+        <div class="bm-service-grid">
+          <div class="bm-service-option" onclick="selectBmService(this, 'Basic Nanny – AED 3,200')"><i class="fas fa-leaf"></i> Basic<small style="font-size:10px;color:var(--gray-400)">AED 3,200</small></div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Standard Nanny – AED 4,500')"><i class="fas fa-crown"></i> Standard<small style="font-size:10px;color:var(--gray-400)">AED 4,500</small></div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Premium Nanny – AED 6,500')"><i class="fas fa-gem"></i> Premium<small style="font-size:10px;color:var(--gray-400)">AED 6,500</small></div>
+        </div>
+        <button class="btn btn--primary btn--full bm-next" onclick="bmNext(1)" disabled id="bmNextBtn1">Next: Your Details <i class="fas fa-arrow-right"></i></button>
+      </div>
+      <div class="bm-panel" id="bmPanel2">
+        <h3>Your Contact Details</h3>
+        <div class="form-group"><label>Full Name *</label><input type="text" id="bmName" placeholder="Your full name"></div>
+        <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" id="bmPhone" placeholder="+971 XX XXX XXXX"></div>
+        <div class="form-group"><label>Emirate *</label><select id="bmEmirate"><option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option><option>Other</option></select></div>
+        <div class="form-group"><label>Preferred Start Date</label><input type="date" id="bmDate"></div>
+        <div class="bm-btns">
+          <button class="btn btn--ghost" onclick="bmPrev(2)">← Back</button>
+          <button class="btn btn--primary" onclick="bmNext(2)">Next: Confirm <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="bm-panel" id="bmPanel3">
+        <div class="bm-confirm">
+          <div class="bm-confirm__icon"><i class="fas fa-check-circle"></i></div>
+          <h3>Almost there!</h3>
+          <div class="bm-confirm__summary" id="bmSummary"></div>
+          <p class="bm-confirm__note">Our team will contact you within 30 minutes via WhatsApp.</p>
+          <div class="bm-btns">
+            <button class="btn btn--ghost" onclick="bmPrev(3)">← Edit</button>
+            <button class="btn btn--primary btn--full" onclick="submitBooking()"><i class="fas fa-rocket"></i> Confirm Booking</button>
+          </div>
+          <a href="https://wa.me/971500000000" class="bm-whatsapp-alt" target="_blank"><i class="fab fa-whatsapp"></i> Or book instantly via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-sidebar__header">
+      <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+      <button class="cart-sidebar__close" onclick="closeCart()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-sidebar__body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty"><i class="fas fa-shopping-cart"></i><p>Your cart is empty</p></div>
+      <div class="cart-items" id="cartItems"></div>
+    </div>
+    <div class="cart-sidebar__footer" id="cartFooter" style="display:none">
+      <div class="cart-total"><span>Total (first month)</span><strong id="cartTotal">AED 0</strong></div>
+      <button class="btn btn--primary btn--full" onclick="openBookingModal()"><i class="fas fa-calendar-check"></i> Proceed to Booking</button>
+      <button class="btn btn--ghost btn--full" onclick="clearCart()">Clear Cart</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+  <script>
+    // FAQ Toggle
+    function toggleFaq(header) {
+      const item = header.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+  </script>
+</body>
+</html>

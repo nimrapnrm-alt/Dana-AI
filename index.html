@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dana Al Tawash | Premium Home Services – UAE</title>
+  <meta name="description" content="Book trusted home services in UAE. Housemaids, Nannies, Home Nurses, Drivers, Private Chefs & more. 10,000+ Happy Families. Licensed & Regulated.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ PRELOADER ══ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__logo">
+      <span class="preloader__d">D</span><span class="preloader__text">ana Al Tawash</span>
+    </div>
+    <div class="preloader__bar"><div class="preloader__fill"></div></div>
+  </div>
+
+  <!-- ══ ANNOUNCEMENT BAR ══ -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="container">
+      <div class="announcement-bar__inner">
+        <i class="fas fa-star"></i>
+        <span>Summer 2026 Special: <strong>20% OFF</strong> on all new bookings — Use code <strong>SUMMER20</strong></span>
+        <button class="announcement-bar__close" onclick="document.getElementById('announcementBar').style.display='none'">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <!-- Logo -->
+        <a href="index.html" class="nav__logo">
+          <div class="nav__logo-icon"><i class="fas fa-home"></i></div>
+          <div class="nav__logo-text">
+            <span class="nav__logo-main">Dana Al Tawash</span>
+            <span class="nav__logo-sub">Home Services</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu -->
+        <ul class="nav__menu" id="navMenu">
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#packages" class="nav__link">Packages</a></li>
+          <li><a href="#how-it-works" class="nav__link">How It Works</a></li>
+          <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <!-- Header Actions -->
+        <div class="nav__actions">
+          <button class="nav__icon-btn" id="searchBtn" title="Search">
+            <i class="fas fa-search"></i>
+          </button>
+          <a href="https://wa.me/971500000000" class="nav__whatsapp" target="_blank" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+          </a>
+          <button class="nav__icon-btn" id="userBtn" title="Account">
+            <i class="fas fa-user"></i>
+          </button>
+          <button class="nav__icon-btn nav__cart-btn" id="cartBtn" title="Cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="nav__cart-badge" id="cartBadge">0</span>
+          </button>
+          <a href="#booking" class="btn btn--primary btn--sm nav__book-btn" id="navBookBtn">
+            Book Now
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger -->
+        <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu__inner">
+        <ul>
+          <li><a href="#services" class="mobile-menu__link"><i class="fas fa-concierge-bell"></i> Services</a></li>
+          <li><a href="#packages" class="mobile-menu__link"><i class="fas fa-tags"></i> Packages</a></li>
+          <li><a href="#how-it-works" class="mobile-menu__link"><i class="fas fa-route"></i> How It Works</a></li>
+          <li><a href="#testimonials" class="mobile-menu__link"><i class="fas fa-star"></i> Reviews</a></li>
+          <li><a href="#contact" class="mobile-menu__link"><i class="fas fa-phone"></i> Contact</a></li>
+        </ul>
+        <div class="mobile-menu__ctas">
+          <a href="https://wa.me/971500000000" class="btn btn--whatsapp btn--full" target="_blank">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+          <a href="#booking" class="btn btn--primary btn--full mobile-menu__book">
+            <i class="fas fa-calendar-check"></i> Book Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero__grid">
+
+        <!-- Left Content -->
+        <div class="hero__content" data-animate="fade-up">
+          <div class="hero__eyebrow">
+            <span class="hero__eyebrow-dot"></span>
+            Trusted by 10,000+ UAE Families
+          </div>
+          <h1 class="hero__headline">
+            Your Comfort<br>
+            <span class="hero__headline-accent">Starts Here</span>
+          </h1>
+          <p class="hero__tagline">
+            Everything Your Home Needs — In One Place
+          </p>
+          <div class="hero__service-tags">
+            <span class="hero__tag"><i class="fas fa-broom"></i> Housemaids</span>
+            <span class="hero__tag"><i class="fas fa-baby"></i> Nannies</span>
+            <span class="hero__tag"><i class="fas fa-heartbeat"></i> Home Nurses</span>
+            <span class="hero__tag"><i class="fas fa-car"></i> Drivers</span>
+            <span class="hero__tag"><i class="fas fa-utensils"></i> Chefs</span>
+          </div>
+          <div class="hero__ctas">
+            <button class="btn btn--primary btn--lg" onclick="openBookingModal()">
+              <i class="fas fa-calendar-check"></i>
+              Book Now
+              <i class="fas fa-arrow-right"></i>
+            </button>
+            <a href="#services" class="btn btn--outline btn--lg">
+              Explore Services
+            </a>
+          </div>
+          <div class="hero__rating">
+            <div class="hero__stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <span><strong>4.9/5</strong> from 3,800+ reviews</span>
+          </div>
+        </div>
+
+        <!-- Right Image -->
+        <div class="hero__visual" data-animate="fade-left">
+          <div class="hero__image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=640&h=720&fit=crop"
+              alt="Luxury home interior – Dana Al Tawash"
+              class="hero__image"
+              loading="eager"
+            >
+            <!-- Floating cards -->
+            <div class="hero__float hero__float--1">
+              <div class="hero__float-icon"><i class="fas fa-check-circle"></i></div>
+              <div>
+                <div class="hero__float-title">UAE Licensed</div>
+                <div class="hero__float-sub">All services certified</div>
+              </div>
+            </div>
+            <div class="hero__float hero__float--2">
+              <div class="hero__float-icon"><i class="fas fa-users"></i></div>
+              <div>
+                <div class="hero__float-title">10,000+</div>
+                <div class="hero__float-sub">Happy Families</div>
+              </div>
+            </div>
+            <div class="hero__float hero__float--3">
+              <i class="fas fa-headset"></i>
+              <span>24/7 Support</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero decoration -->
+    <div class="hero__bg-shape hero__bg-shape--1"></div>
+    <div class="hero__bg-shape hero__bg-shape--2"></div>
+  </section>
+
+  <!-- ══ TRUST BAR ══ -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-bar__grid">
+        <div class="trust-bar__item">
+          <div class="trust-bar__icon"><i class="fas fa-users"></i></div>
+          <div class="trust-bar__content">
+            <strong>10,000+</strong>
+            <span>Happy Families</span>
+          </div>
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <div class="trust-bar__icon"><i class="fas fa-certificate"></i></div>
+          <div class="trust-bar__content">
+            <strong>100% Licensed</strong>
+            <span>In UAE</span>
+          </div>
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <div class="trust-bar__icon"><i class="fas fa-file-contract"></i></div>
+          <div class="trust-bar__content">
+            <strong>Official</strong>
+            <span>Contracts</span>
+          </div>
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <div class="trust-bar__icon"><i class="fas fa-headset"></i></div>
+          <div class="trust-bar__content">
+            <strong>24/7 Support</strong>
+            <span>Always Here</span>
+          </div>
+        </div>
+        <div class="trust-bar__divider"></div>
+        <div class="trust-bar__item">
+          <div class="trust-bar__icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="trust-bar__content">
+            <strong>Trained</strong>
+            <span>Professionals</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ SERVICES ══ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Our Services</div>
+        <h2 class="section-title">Browse & Book Services</h2>
+        <p class="section-subtitle">Premium home services at your fingertips — trained, verified, and available when you need them.</p>
+      </div>
+
+      <!-- Filter -->
+      <div class="services__filter" data-animate="fade-up">
+        <button class="filter-btn active" data-filter="all">All Services</button>
+        <button class="filter-btn" data-filter="domestic">Domestic</button>
+        <button class="filter-btn" data-filter="childcare">Childcare</button>
+        <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+      </div>
+
+      <!-- Service Cards Grid -->
+      <div class="services__grid" id="servicesGrid">
+
+        <!-- Housemaid -->
+        <div class="service-card" data-category="domestic" data-animate="fade-up">
+          <div class="service-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=400&h=260&fit=crop" alt="Housemaid Service" class="service-card__image" loading="lazy">
+            <div class="service-card__badge">Popular</div>
+            <button class="service-card__wishlist" onclick="toggleWishlist(this, 'Housemaid')" title="Add to Wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+          </div>
+          <div class="service-card__body">
+            <div class="service-card__category">Domestic</div>
+            <h3 class="service-card__name">Housemaids</h3>
+            <p class="service-card__desc">Reliable, trained domestic helpers for daily cleaning, cooking, and household management.</p>
+            <div class="service-card__meta">
+              <div class="service-card__rating">
+                <i class="fas fa-star"></i>
+                <span>4.9</span>
+                <small>(1,240 reviews)</small>
+              </div>
+            </div>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <small>Starting from</small>
+                <strong>AED 2,800<span>/month</span></strong>
+              </div>
+              <div class="service-card__actions">
+                <a href="nanny.html" class="btn btn--ghost btn--sm">Details</a>
+                <button class="btn btn--primary btn--sm" onclick="addToCart('Housemaid', 2800)">
+                  <i class="fas fa-cart-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nannies -->
+        <div class="service-card" data-category="childcare" data-animate="fade-up">
+          <div class="service-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=400&h=260&fit=crop" alt="Nanny Service" class="service-card__image" loading="lazy">
+            <div class="service-card__badge service-card__badge--gold">Top Rated</div>
+            <button class="service-card__wishlist" onclick="toggleWishlist(this, 'Nanny')" title="Add to Wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+          </div>
+          <div class="service-card__body">
+            <div class="service-card__category">Childcare</div>
+            <h3 class="service-card__name">Nannies</h3>
+            <p class="service-card__desc">Caring, experienced nannies who treat your children like family with full-time or part-time options.</p>
+            <div class="service-card__meta">
+              <div class="service-card__rating">
+                <i class="fas fa-star"></i>
+                <span>4.9</span>
+                <small>(980 reviews)</small>
+              </div>
+            </div>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <small>Starting from</small>
+                <strong>AED 3,200<span>/month</span></strong>
+              </div>
+              <div class="service-card__actions">
+                <a href="nanny.html" class="btn btn--ghost btn--sm">Details</a>
+                <button class="btn btn--primary btn--sm" onclick="addToCart('Nanny', 3200)">
+                  <i class="fas fa-cart-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Home Nursing -->
+        <div class="service-card" data-category="healthcare" data-animate="fade-up">
+          <div class="service-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=400&h=260&fit=crop" alt="Home Nursing Service" class="service-card__image" loading="lazy">
+            <button class="service-card__wishlist" onclick="toggleWishlist(this, 'Home Nursing')" title="Add to Wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+          </div>
+          <div class="service-card__body">
+            <div class="service-card__category">Healthcare</div>
+            <h3 class="service-card__name">Home Nursing</h3>
+            <p class="service-card__desc">Qualified nurses for post-surgical care, chronic illness, and specialized medical support at home.</p>
+            <div class="service-card__meta">
+              <div class="service-card__rating">
+                <i class="fas fa-star"></i>
+                <span>4.8</span>
+                <small>(640 reviews)</small>
+              </div>
+            </div>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <small>Starting from</small>
+                <strong>AED 4,500<span>/month</span></strong>
+              </div>
+              <div class="service-card__actions">
+                <a href="nanny.html" class="btn btn--ghost btn--sm">Details</a>
+                <button class="btn btn--primary btn--sm" onclick="addToCart('Home Nursing', 4500)">
+                  <i class="fas fa-cart-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drivers -->
+        <div class="service-card" data-category="lifestyle" data-animate="fade-up">
+          <div class="service-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=400&h=260&fit=crop" alt="Driver Service" class="service-card__image" loading="lazy">
+            <button class="service-card__wishlist" onclick="toggleWishlist(this, 'Driver')" title="Add to Wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+          </div>
+          <div class="service-card__body">
+            <div class="service-card__category">Lifestyle</div>
+            <h3 class="service-card__name">Drivers</h3>
+            <p class="service-card__desc">Professional, licensed drivers for school runs, errands, airport transfers, and daily commutes.</p>
+            <div class="service-card__meta">
+              <div class="service-card__rating">
+                <i class="fas fa-star"></i>
+                <span>4.7</span>
+                <small>(520 reviews)</small>
+              </div>
+            </div>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <small>Starting from</small>
+                <strong>AED 2,500<span>/month</span></strong>
+              </div>
+              <div class="service-card__actions">
+                <a href="nanny.html" class="btn btn--ghost btn--sm">Details</a>
+                <button class="btn btn--primary btn--sm" onclick="addToCart('Driver', 2500)">
+                  <i class="fas fa-cart-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Private Chefs -->
+        <div class="service-card" data-category="lifestyle" data-animate="fade-up">
+          <div class="service-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&h=260&fit=crop" alt="Private Chef Service" class="service-card__image" loading="lazy">
+            <div class="service-card__badge service-card__badge--purple">New</div>
+            <button class="service-card__wishlist" onclick="toggleWishlist(this, 'Private Chef')" title="Add to Wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+          </div>
+          <div class="service-card__body">
+            <div class="service-card__category">Lifestyle</div>
+            <h3 class="service-card__name">Private Chefs</h3>
+            <p class="service-card__desc">Gourmet home chefs skilled in Arabic, Asian, Western cuisines — daily meals to private events.</p>
+            <div class="service-card__meta">
+              <div class="service-card__rating">
+                <i class="fas fa-star"></i>
+                <span>4.9</span>
+                <small>(410 reviews)</small>
+              </div>
+            </div>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <small>Starting from</small>
+                <strong>AED 5,000<span>/month</span></strong>
+              </div>
+              <div class="service-card__actions">
+                <a href="nanny.html" class="btn btn--ghost btn--sm">Details</a>
+                <button class="btn btn--primary btn--sm" onclick="addToCart('Private Chef', 5000)">
+                  <i class="fas fa-cart-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cleaning -->
+        <div class="service-card" data-category="domestic" data-animate="fade-up">
+          <div class="service-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1527515637462-cff94aca208d?w=400&h=260&fit=crop" alt="Cleaning Service" class="service-card__image" loading="lazy">
+            <button class="service-card__wishlist" onclick="toggleWishlist(this, 'Cleaning')" title="Add to Wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+          </div>
+          <div class="service-card__body">
+            <div class="service-card__category">Domestic</div>
+            <h3 class="service-card__name">Cleaning Services</h3>
+            <p class="service-card__desc">Deep cleaning, regular maintenance, and specialized sanitation for a spotless home environment.</p>
+            <div class="service-card__meta">
+              <div class="service-card__rating">
+                <i class="fas fa-star"></i>
+                <span>4.8</span>
+                <small>(890 reviews)</small>
+              </div>
+            </div>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <small>Starting from</small>
+                <strong>AED 150<span>/visit</span></strong>
+              </div>
+              <div class="service-card__actions">
+                <a href="nanny.html" class="btn btn--ghost btn--sm">Details</a>
+                <button class="btn btn--primary btn--sm" onclick="addToCart('Cleaning', 150)">
+                  <i class="fas fa-cart-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Elderly Care -->
+        <div class="service-card" data-category="healthcare" data-animate="fade-up">
+          <div class="service-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=400&h=260&fit=crop" alt="Elderly Care Service" class="service-card__image" loading="lazy">
+            <div class="service-card__badge service-card__badge--teal">Trusted</div>
+            <button class="service-card__wishlist" onclick="toggleWishlist(this, 'Elderly Care')" title="Add to Wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+          </div>
+          <div class="service-card__body">
+            <div class="service-card__category">Healthcare</div>
+            <h3 class="service-card__name">Elderly Care</h3>
+            <p class="service-card__desc">Compassionate caregivers for elderly parents — daily assistance, companionship, and medical monitoring.</p>
+            <div class="service-card__meta">
+              <div class="service-card__rating">
+                <i class="fas fa-star"></i>
+                <span>4.9</span>
+                <small>(320 reviews)</small>
+              </div>
+            </div>
+            <div class="service-card__footer">
+              <div class="service-card__price">
+                <small>Starting from</small>
+                <strong>AED 4,000<span>/month</span></strong>
+              </div>
+              <div class="service-card__actions">
+                <a href="nanny.html" class="btn btn--ghost btn--sm">Details</a>
+                <button class="btn btn--primary btn--sm" onclick="addToCart('Elderly Care', 4000)">
+                  <i class="fas fa-cart-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /services__grid -->
+
+      <div class="services__cta" data-animate="fade-up">
+        <a href="nanny.html" class="btn btn--outline btn--lg">
+          View All Services <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ PACKAGES ══ -->
+  <section class="packages section section--alt" id="packages">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Pricing Plans</div>
+        <h2 class="section-title">Choose Your Package</h2>
+        <p class="section-subtitle">Transparent pricing with no hidden fees. Upgrade or cancel anytime.</p>
+      </div>
+
+      <!-- Toggle Monthly / Annual -->
+      <div class="packages__toggle" data-animate="fade-up">
+        <button class="toggle-btn active" id="monthlyBtn" onclick="switchBilling('monthly')">Monthly</button>
+        <button class="toggle-btn" id="annualBtn" onclick="switchBilling('annual')">
+          Annual <span class="toggle-save">Save 15%</span>
+        </button>
+      </div>
+
+      <div class="packages__grid" data-animate="fade-up">
+
+        <!-- Basic -->
+        <div class="package-card">
+          <div class="package-card__header">
+            <div class="package-card__icon"><i class="fas fa-leaf"></i></div>
+            <h3 class="package-card__name">Basic</h3>
+            <p class="package-card__tagline">Perfect for getting started</p>
+          </div>
+          <div class="package-card__price">
+            <span class="package-card__currency">AED</span>
+            <span class="package-card__amount" data-monthly="2500" data-annual="2125">2,500</span>
+            <span class="package-card__period">/month</span>
+          </div>
+          <ul class="package-card__features">
+            <li class="included"><i class="fas fa-check"></i> 1 Service Professional</li>
+            <li class="included"><i class="fas fa-check"></i> Standard Background Check</li>
+            <li class="included"><i class="fas fa-check"></i> Monthly Contract</li>
+            <li class="included"><i class="fas fa-check"></i> Business Hours Support</li>
+            <li class="included"><i class="fas fa-check"></i> Free Replacement (1x)</li>
+            <li class="excluded"><i class="fas fa-times"></i> Priority Booking</li>
+            <li class="excluded"><i class="fas fa-times"></i> VIP Concierge</li>
+            <li class="excluded"><i class="fas fa-times"></i> Multiple Staff</li>
+          </ul>
+          <button class="btn btn--outline btn--full" onclick="selectPackage('Basic', 2500)">
+            Get Started
+          </button>
+        </div>
+
+        <!-- Standard (Most Popular) -->
+        <div class="package-card package-card--featured">
+          <div class="package-card__popular">Most Popular</div>
+          <div class="package-card__header">
+            <div class="package-card__icon"><i class="fas fa-crown"></i></div>
+            <h3 class="package-card__name">Standard</h3>
+            <p class="package-card__tagline">Most chosen by UAE families</p>
+          </div>
+          <div class="package-card__price">
+            <span class="package-card__currency">AED</span>
+            <span class="package-card__amount" data-monthly="3800" data-annual="3230">3,800</span>
+            <span class="package-card__period">/month</span>
+          </div>
+          <ul class="package-card__features">
+            <li class="included"><i class="fas fa-check"></i> 1 Service Professional</li>
+            <li class="included"><i class="fas fa-check"></i> Enhanced Background Check</li>
+            <li class="included"><i class="fas fa-check"></i> Flexible Booking</li>
+            <li class="included"><i class="fas fa-check"></i> 24/7 Support</li>
+            <li class="included"><i class="fas fa-check"></i> Free Replacement (3x)</li>
+            <li class="included"><i class="fas fa-check"></i> Priority Booking</li>
+            <li class="included"><i class="fas fa-check"></i> Monthly Performance Report</li>
+            <li class="excluded"><i class="fas fa-times"></i> VIP Concierge</li>
+          </ul>
+          <button class="btn btn--primary btn--full" onclick="selectPackage('Standard', 3800)">
+            <i class="fas fa-calendar-check"></i> Book This Plan
+          </button>
+        </div>
+
+        <!-- Premium -->
+        <div class="package-card">
+          <div class="package-card__header">
+            <div class="package-card__icon"><i class="fas fa-gem"></i></div>
+            <h3 class="package-card__name">Premium</h3>
+            <p class="package-card__tagline">VIP experience for your family</p>
+          </div>
+          <div class="package-card__price">
+            <span class="package-card__currency">AED</span>
+            <span class="package-card__amount" data-monthly="5500" data-annual="4675">5,500</span>
+            <span class="package-card__period">/month</span>
+          </div>
+          <ul class="package-card__features">
+            <li class="included"><i class="fas fa-check"></i> 2 Service Professionals</li>
+            <li class="included"><i class="fas fa-check"></i> Elite Background Check</li>
+            <li class="included"><i class="fas fa-check"></i> Priority Flexible Booking</li>
+            <li class="included"><i class="fas fa-check"></i> 24/7 Priority Support</li>
+            <li class="included"><i class="fas fa-check"></i> Unlimited Replacements</li>
+            <li class="included"><i class="fas fa-check"></i> Same-Day Priority Booking</li>
+            <li class="included"><i class="fas fa-check"></i> Weekly Performance Report</li>
+            <li class="included"><i class="fas fa-check"></i> VIP Concierge Service</li>
+          </ul>
+          <button class="btn btn--gold btn--full" onclick="selectPackage('Premium', 5500)">
+            <i class="fas fa-gem"></i> Go Premium
+          </button>
+        </div>
+
+      </div><!-- /packages__grid -->
+
+      <p class="packages__note">
+        <i class="fas fa-shield-alt"></i>
+        All packages include official UAE-compliant contracts, comprehensive insurance, and our satisfaction guarantee.
+        <a href="#contact">Need a custom plan?</a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ══ WHY CHOOSE US ══ -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="why-us__layout">
+
+        <div class="why-us__left" data-animate="fade-right">
+          <div class="section-eyebrow">Why Dana Al Tawash</div>
+          <h2 class="section-title">The UAE's Most Trusted<br>Home Services Platform</h2>
+          <p class="section-subtitle">We don't just match you with staff — we build long-term relationships between families and trusted professionals.</p>
+          <div class="why-us__stats">
+            <div class="why-us__stat">
+              <strong>10,000+</strong>
+              <span>Families Served</span>
+            </div>
+            <div class="why-us__stat">
+              <strong>98%</strong>
+              <span>Satisfaction Rate</span>
+            </div>
+            <div class="why-us__stat">
+              <strong>6+</strong>
+              <span>Years in UAE</span>
+            </div>
+          </div>
+          <button class="btn btn--primary" onclick="openBookingModal()">
+            Book Your Service <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <div class="why-us__right" data-animate="fade-left">
+          <div class="why-us__grid">
+
+            <div class="why-card">
+              <div class="why-card__icon why-card__icon--navy">
+                <i class="fas fa-certificate"></i>
+              </div>
+              <h4>Licensed & Legal</h4>
+              <p>Fully licensed by UAE Ministry of Human Resources with all regulatory approvals.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card__icon why-card__icon--gold">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <h4>Trained Staff</h4>
+              <p>Every professional undergoes 80+ hours of training before placement.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card__icon why-card__icon--green">
+                <i class="fas fa-sync-alt"></i>
+              </div>
+              <h4>Fast Replacement</h4>
+              <p>Not satisfied? We provide a free replacement within 48 hours — guaranteed.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card__icon why-card__icon--teal">
+                <i class="fas fa-headset"></i>
+              </div>
+              <h4>24/7 Support</h4>
+              <p>Our dedicated team is available around the clock via WhatsApp, phone, or app.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card__icon why-card__icon--purple">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h4>UAE Regulation Compliant</h4>
+              <p>All contracts follow UAE labor law with insurance and medical coverage included.</p>
+            </div>
+
+            <div class="why-card">
+              <div class="why-card__icon why-card__icon--rose">
+                <i class="fas fa-calendar-alt"></i>
+              </div>
+              <h4>Flexible Booking</h4>
+              <p>Book for a day, a week, or a year. Modify or cancel plans with ease.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ HOW IT WORKS ══ -->
+  <section class="how-it-works section section--alt" id="how-it-works">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Simple Process</div>
+        <h2 class="section-title">Booked in Minutes</h2>
+        <p class="section-subtitle">From browsing to having a professional at your door — it's that simple.</p>
+      </div>
+
+      <div class="steps" data-animate="fade-up">
+        <div class="steps__line"></div>
+
+        <div class="step">
+          <div class="step__number">01</div>
+          <div class="step__icon"><i class="fas fa-search"></i></div>
+          <h4 class="step__title">Choose Service</h4>
+          <p class="step__desc">Browse our service catalog and select the type of professional you need.</p>
+        </div>
+
+        <div class="step">
+          <div class="step__number">02</div>
+          <div class="step__icon"><i class="fas fa-tags"></i></div>
+          <h4 class="step__title">Select Package</h4>
+          <p class="step__desc">Pick Basic, Standard, or Premium based on your needs and budget.</p>
+        </div>
+
+        <div class="step">
+          <div class="step__number">03</div>
+          <div class="step__icon"><i class="fas fa-calendar-check"></i></div>
+          <h4 class="step__title">Confirm Booking</h4>
+          <p class="step__desc">Fill in your details, preferred start date, and any special requirements.</p>
+        </div>
+
+        <div class="step">
+          <div class="step__number">04</div>
+          <div class="step__icon"><i class="fas fa-credit-card"></i></div>
+          <h4 class="step__title">Secure Payment</h4>
+          <p class="step__desc">Pay safely online via card or bank transfer. Split payment available.</p>
+        </div>
+
+        <div class="step">
+          <div class="step__number">05</div>
+          <div class="step__icon"><i class="fas fa-smile-beam"></i></div>
+          <h4 class="step__title">Relax & Enjoy</h4>
+          <p class="step__desc">Your professional arrives on schedule. Sit back and enjoy your home.</p>
+        </div>
+
+      </div>
+
+      <div class="how-it-works__cta" data-animate="fade-up">
+        <button class="btn btn--primary btn--lg" onclick="openBookingModal()">
+          <i class="fas fa-rocket"></i> Start Booking Now
+        </button>
+        <a href="https://wa.me/971500000000" class="btn btn--whatsapp btn--lg" target="_blank">
+          <i class="fab fa-whatsapp"></i> Ask a Question
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ══ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-eyebrow">Customer Reviews</div>
+        <h2 class="section-title">Loved by UAE Families</h2>
+        <p class="section-subtitle">Real stories from real families who trust Dana Al Tawash every day.</p>
+      </div>
+
+      <div class="testimonials__wrapper" data-animate="fade-up">
+        <div class="testimonials__slider" id="testimonialSlider">
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-card__text">"We've had our nanny from Dana Al Tawash for two years now. She is exceptional — professional, caring, and trustworthy. My children adore her. The whole process was seamless."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&crop=faces" alt="Mariam Al Rashidi" class="testimonial-card__photo">
+              <div>
+                <strong>Mariam Al Rashidi</strong>
+                <span>Dubai, UAE</span>
+              </div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-card__text">"The home nurse they provided for my father was incredibly professional. She managed his medication schedule perfectly and gave us real peace of mind. Highly recommend the Premium plan."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=faces" alt="Ahmed Al Mansoori" class="testimonial-card__photo">
+              <div>
+                <strong>Ahmed Al Mansoori</strong>
+                <span>Abu Dhabi, UAE</span>
+              </div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-card__text">"I booked a housemaid through the website in literally 5 minutes. She started the next week. The quality of service is outstanding and the contract process was transparent. 10/10!"</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=faces" alt="Fatima Khalil" class="testimonial-card__photo">
+              <div>
+                <strong>Fatima Khalil</strong>
+                <span>Sharjah, UAE</span>
+              </div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+            <p class="testimonial-card__text">"Our private chef has completely transformed our family's lifestyle. Healthy, delicious meals every day. Dana Al Tawash's vetting process gave us complete confidence from day one."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=60&h=60&fit=crop&crop=faces" alt="Khalid Al Shamsi" class="testimonial-card__photo">
+              <div>
+                <strong>Khalid Al Shamsi</strong>
+                <span>Dubai, UAE</span>
+              </div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-card__text">"When I needed a replacement for our driver, they sent someone within 24 hours. The 24/7 support is genuinely incredible. I've recommended Dana Al Tawash to all my friends."</p>
+            <div class="testimonial-card__author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=60&h=60&fit=crop&crop=faces" alt="Noura Al Hassan" class="testimonial-card__photo">
+              <div>
+                <strong>Noura Al Hassan</strong>
+                <span>Ras Al Khaimah, UAE</span>
+              </div>
+              <div class="testimonial-card__verified"><i class="fas fa-check-circle"></i> Verified</div>
+            </div>
+          </div>
+
+        </div><!-- /slider -->
+
+        <div class="testimonials__controls">
+          <button class="testimonials__arrow" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+          <div class="testimonials__dots" id="testimonialDots"></div>
+          <button class="testimonials__arrow" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+      </div><!-- /wrapper -->
+
+      <div class="testimonials__summary" data-animate="fade-up">
+        <div class="testimonials__overall">
+          <div class="testimonials__score">4.9</div>
+          <div>
+            <div class="testimonials__stars-big">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <div class="testimonials__count">Based on 3,800+ reviews</div>
+          </div>
+        </div>
+        <div class="testimonials__bars">
+          <div class="rating-bar"><span>5 ★</span><div class="bar"><div class="bar__fill" style="width:78%"></div></div><span>78%</span></div>
+          <div class="rating-bar"><span>4 ★</span><div class="bar"><div class="bar__fill" style="width:15%"></div></div><span>15%</span></div>
+          <div class="rating-bar"><span>3 ★</span><div class="bar"><div class="bar__fill" style="width:5%"></div></div><span>5%</span></div>
+          <div class="rating-bar"><span>2 ★</span><div class="bar"><div class="bar__fill bar__fill--low" style="width:2%"></div></div><span>2%</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ PROMO BANNER ══ -->
+  <section class="promo-banner" id="offers">
+    <div class="promo-banner__bg"></div>
+    <div class="container">
+      <div class="promo-banner__content" data-animate="fade-up">
+        <div class="promo-banner__tag"><i class="fas fa-fire"></i> Limited Offer</div>
+        <h2 class="promo-banner__title">Summer 2026 Exclusive</h2>
+        <p class="promo-banner__subtitle">Book any service this month and get <strong>20% OFF</strong> your first month. Offer ends soon!</p>
+
+        <div class="countdown" id="countdown">
+          <div class="countdown__unit">
+            <span class="countdown__num" id="cdDays">07</span>
+            <span class="countdown__label">Days</span>
+          </div>
+          <div class="countdown__sep">:</div>
+          <div class="countdown__unit">
+            <span class="countdown__num" id="cdHours">12</span>
+            <span class="countdown__label">Hours</span>
+          </div>
+          <div class="countdown__sep">:</div>
+          <div class="countdown__unit">
+            <span class="countdown__num" id="cdMins">45</span>
+            <span class="countdown__label">Mins</span>
+          </div>
+          <div class="countdown__sep">:</div>
+          <div class="countdown__unit">
+            <span class="countdown__num" id="cdSecs">00</span>
+            <span class="countdown__label">Secs</span>
+          </div>
+        </div>
+
+        <div class="promo-banner__ctas">
+          <button class="btn btn--white btn--lg" onclick="openBookingModal()">
+            <i class="fas fa-tag"></i> Claim 20% Off Now
+          </button>
+          <a href="https://wa.me/971500000000" class="btn btn--whatsapp btn--lg" target="_blank">
+            <i class="fab fa-whatsapp"></i> Get This Offer
+          </a>
+        </div>
+
+        <p class="promo-banner__code">Use code: <strong class="promo-banner__code-val">SUMMER20</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT / CTA ══ -->
+  <section class="contact-cta section" id="contact">
+    <div class="container">
+      <div class="contact-cta__grid">
+
+        <div class="contact-cta__left" data-animate="fade-right">
+          <div class="section-eyebrow">Get In Touch</div>
+          <h2 class="section-title">Ready to Book? <br>Let's Talk.</h2>
+          <p>Our team is ready to help you find the perfect home service professional. Contact us via WhatsApp for an instant response.</p>
+
+          <div class="contact-cta__channels">
+            <a href="https://wa.me/971500000000" class="contact-channel contact-channel--whatsapp" target="_blank">
+              <div class="contact-channel__icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp (Fastest)</strong>
+                <span>+971 50 000 0000</span>
+              </div>
+            </a>
+            <a href="tel:+97140000000" class="contact-channel">
+              <div class="contact-channel__icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <strong>Phone</strong>
+                <span>+971 4 000 0000</span>
+              </div>
+            </a>
+            <a href="mailto:info@danatawash.ae" class="contact-channel">
+              <div class="contact-channel__icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span>info@danatawash.ae</span>
+              </div>
+            </a>
+            <div class="contact-channel">
+              <div class="contact-channel__icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Working Hours</strong>
+                <span>Sat–Thu: 8AM–9PM | 24/7 Emergency</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-cta__right" data-animate="fade-left">
+          <form class="booking-form" onsubmit="submitContactForm(event)">
+            <h3>Quick Booking Inquiry</h3>
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your full name" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" placeholder="+971 XX XXX XXXX" required>
+              </div>
+              <div class="form-group">
+                <label>Service</label>
+                <select required>
+                  <option value="">Select service</option>
+                  <option>Housemaid</option>
+                  <option>Nanny</option>
+                  <option>Home Nursing</option>
+                  <option>Driver</option>
+                  <option>Private Chef</option>
+                  <option>Cleaning</option>
+                  <option>Elderly Care</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Message (Optional)</label>
+              <textarea placeholder="Any special requirements or questions..." rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="fas fa-paper-plane"></i> Send Inquiry
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" id="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+
+          <!-- Brand -->
+          <div class="footer__brand">
+            <a href="index.html" class="footer__logo">
+              <div class="footer__logo-icon"><i class="fas fa-home"></i></div>
+              <div>
+                <span class="footer__logo-main">Dana Al Tawash</span>
+                <span class="footer__logo-sub">Home Services</span>
+              </div>
+            </a>
+            <p class="footer__brand-desc">UAE's premier home services platform. Trusted by over 10,000 families since 2018. Licensed, regulated, and dedicated to excellence.</p>
+            <div class="footer__social">
+              <a href="#" class="footer__social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="footer__social-link" title="TikTok"><i class="fab fa-tiktok"></i></a>
+              <a href="#" class="footer__social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="footer__social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://wa.me/971500000000" class="footer__social-link footer__social-link--whatsapp" title="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer__col">
+            <h5 class="footer__col-title">Quick Links</h5>
+            <ul class="footer__links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#packages">Pricing</a></li>
+              <li><a href="#how-it-works">How It Works</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#offers">Current Offers</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="footer__col">
+            <h5 class="footer__col-title">Our Services</h5>
+            <ul class="footer__links">
+              <li><a href="nanny.html"><i class="fas fa-chevron-right"></i> Housemaids</a></li>
+              <li><a href="nanny.html"><i class="fas fa-chevron-right"></i> Nannies</a></li>
+              <li><a href="nanny.html"><i class="fas fa-chevron-right"></i> Home Nursing</a></li>
+              <li><a href="nanny.html"><i class="fas fa-chevron-right"></i> Drivers</a></li>
+              <li><a href="nanny.html"><i class="fas fa-chevron-right"></i> Private Chefs</a></li>
+              <li><a href="nanny.html"><i class="fas fa-chevron-right"></i> Cleaning Services</a></li>
+              <li><a href="nanny.html"><i class="fas fa-chevron-right"></i> Elderly Care</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="footer__col">
+            <h5 class="footer__col-title">Contact Us</h5>
+            <ul class="footer__contact">
+              <li><i class="fas fa-map-marker-alt"></i> Dubai, UAE</li>
+              <li><i class="fas fa-phone"></i> <a href="tel:+97140000000">+971 4 000 0000</a></li>
+              <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/971500000000">+971 50 000 0000</a></li>
+              <li><i class="fas fa-envelope"></i> <a href="mailto:info@danatawash.ae">info@danatawash.ae</a></li>
+            </ul>
+            <h5 class="footer__col-title" style="margin-top:1.5rem">Working Hours</h5>
+            <ul class="footer__contact">
+              <li><i class="fas fa-clock"></i> Sat–Thu: 8AM – 9PM</li>
+              <li><i class="fas fa-phone-alt"></i> 24/7 Emergency Line</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p>© 2026 Dana Al Tawash. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+          <div class="footer__license">
+            <i class="fas fa-shield-alt"></i>
+            <span>Licensed by UAE MOHRE | TRN 100-123-456-7</span>
+          </div>
+          <div class="footer__payments">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-apple-pay"></i>
+            <i class="fab fa-google-pay"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══ FLOATING WHATSAPP ══ -->
+  <a href="https://wa.me/971500000000" class="whatsapp-float" target="_blank" id="whatsappFloat" title="Chat on WhatsApp">
+    <div class="whatsapp-float__pulse"></div>
+    <i class="fab fa-whatsapp whatsapp-float__icon"></i>
+    <span class="whatsapp-float__label">Talk To Us Instantly</span>
+  </a>
+
+  <!-- ══ MOBILE STICKY BAR ══ -->
+  <div class="mobile-sticky">
+    <a href="https://wa.me/971500000000" class="btn btn--whatsapp mobile-sticky__btn" target="_blank">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <button class="btn btn--primary mobile-sticky__btn" onclick="openBookingModal()">
+      <i class="fas fa-calendar-check"></i> Book Now
+    </button>
+  </div>
+
+  <!-- ══ CART SIDEBAR ══ -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-sidebar__header">
+      <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+      <button class="cart-sidebar__close" onclick="closeCart()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-sidebar__body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <i class="fas fa-shopping-cart"></i>
+        <p>Your cart is empty</p>
+        <button class="btn btn--primary" onclick="closeCart(); document.getElementById('services').scrollIntoView({behavior:'smooth'})">
+          Browse Services
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+    </div>
+    <div class="cart-sidebar__footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total (first month)</span>
+        <strong id="cartTotal">AED 0</strong>
+      </div>
+      <button class="btn btn--primary btn--full" onclick="openBookingModal()">
+        <i class="fas fa-calendar-check"></i> Proceed to Booking
+      </button>
+      <button class="btn btn--ghost btn--full" onclick="clearCart()">Clear Cart</button>
+    </div>
+  </div>
+
+  <!-- ══ SEARCH MODAL ══ -->
+  <div class="modal-overlay" id="searchOverlay" onclick="closeSearch()"></div>
+  <div class="search-modal" id="searchModal">
+    <div class="search-modal__inner">
+      <div class="search-modal__input-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" placeholder="Search services, packages, FAQ…" oninput="handleSearch(this.value)">
+        <button onclick="closeSearch()"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="search-modal__results" id="searchResults">
+        <div class="search-modal__suggestions">
+          <p>Popular searches:</p>
+          <div class="search-tags">
+            <button onclick="handleSearch('Housemaid')">Housemaid</button>
+            <button onclick="handleSearch('Nanny')">Nanny</button>
+            <button onclick="handleSearch('Nurse')">Home Nurse</button>
+            <button onclick="handleSearch('Driver')">Driver</button>
+            <button onclick="handleSearch('Chef')">Chef</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ BOOKING MODAL ══ -->
+  <div class="modal-overlay" id="bookingOverlay" onclick="closeBookingModal()"></div>
+  <div class="booking-modal" id="bookingModal">
+    <div class="booking-modal__header">
+      <div class="booking-modal__logo"><i class="fas fa-calendar-check"></i> Quick Booking</div>
+      <button class="booking-modal__close" onclick="closeBookingModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="booking-modal__body">
+      <div class="booking-modal__steps">
+        <div class="bm-step active" id="bmStep1">
+          <span class="bm-step__num">1</span> Service
+        </div>
+        <div class="bm-step__line"></div>
+        <div class="bm-step" id="bmStep2">
+          <span class="bm-step__num">2</span> Details
+        </div>
+        <div class="bm-step__line"></div>
+        <div class="bm-step" id="bmStep3">
+          <span class="bm-step__num">3</span> Confirm
+        </div>
+      </div>
+
+      <!-- Step 1: Select Service -->
+      <div class="bm-panel active" id="bmPanel1">
+        <h3>What service do you need?</h3>
+        <div class="bm-service-grid">
+          <div class="bm-service-option" onclick="selectBmService(this, 'Housemaid')">
+            <i class="fas fa-broom"></i> Housemaid
+          </div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Nanny')">
+            <i class="fas fa-baby"></i> Nanny
+          </div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Home Nursing')">
+            <i class="fas fa-heartbeat"></i> Home Nurse
+          </div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Driver')">
+            <i class="fas fa-car"></i> Driver
+          </div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Private Chef')">
+            <i class="fas fa-utensils"></i> Private Chef
+          </div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Cleaning')">
+            <i class="fas fa-spray-can"></i> Cleaning
+          </div>
+          <div class="bm-service-option" onclick="selectBmService(this, 'Elderly Care')">
+            <i class="fas fa-hand-holding-heart"></i> Elderly Care
+          </div>
+        </div>
+        <button class="btn btn--primary btn--full bm-next" onclick="bmNext(1)" disabled id="bmNextBtn1">
+          Next: Your Details <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+
+      <!-- Step 2: Details -->
+      <div class="bm-panel" id="bmPanel2">
+        <h3>Your Contact Details</h3>
+        <div class="form-group"><label>Full Name *</label><input type="text" id="bmName" placeholder="Your full name"></div>
+        <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" id="bmPhone" placeholder="+971 XX XXX XXXX"></div>
+        <div class="form-group"><label>Emirate *</label>
+          <select id="bmEmirate">
+            <option>Dubai</option><option>Abu Dhabi</option><option>Sharjah</option>
+            <option>Ras Al Khaimah</option><option>Ajman</option><option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Preferred Start Date</label><input type="date" id="bmDate"></div>
+        <div class="bm-btns">
+          <button class="btn btn--ghost" onclick="bmPrev(2)">← Back</button>
+          <button class="btn btn--primary" onclick="bmNext(2)">Next: Confirm <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Step 3: Confirm -->
+      <div class="bm-panel" id="bmPanel3">
+        <div class="bm-confirm">
+          <div class="bm-confirm__icon"><i class="fas fa-check-circle"></i></div>
+          <h3>Almost there!</h3>
+          <div class="bm-confirm__summary" id="bmSummary"></div>
+          <p class="bm-confirm__note">Our team will contact you within 30 minutes to complete your booking.</p>
+          <div class="bm-btns">
+            <button class="btn btn--ghost" onclick="bmPrev(3)">← Edit</button>
+            <button class="btn btn--primary btn--full" onclick="submitBooking()">
+              <i class="fas fa-rocket"></i> Confirm Booking
+            </button>
+          </div>
+          <a href="https://wa.me/971500000000" class="bm-whatsapp-alt" target="_blank">
+            <i class="fab fa-whatsapp"></i> Or book instantly via WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ TOAST ══ -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
